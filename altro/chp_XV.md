@@ -1,0 +1,1 @@
+## Capo III · Disposizioni per favorire il superamento e l'eliminazione delle barriere architettoniche negli edifici privati, pubblici e privati aperti al pubblico Sezione I Eliminazione delle barriere architettoniche negli edifici privati
