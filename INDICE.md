@@ -51,7 +51,7 @@
 - [art. 38](art-038.md)
 - [art. 39](art-039.md)
 - [art. 40](art-040.md)
-- [art. 41](art-041.md)
+- [Art. 41.](art-041.md)
 - [Art. 42. · (L) Ritardato od omesso versamento del contributo di costruzione (legge 28 febbraio 1985, n. 47, art. 3)](art-042.md)
 - [Art. 43. · (L) Riscossione (legge 28 febbraio 1985, n. 47, art. 16)](art-043.md)
 - [art. 44](art-044.md)
