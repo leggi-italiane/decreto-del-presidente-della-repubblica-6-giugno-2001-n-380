@@ -30,7 +30,7 @@
 - [art. 21](art-021.md)
 - [Capo III · Denuncia di inizio attivita'](altro/chp_VI.md)
 - [Art. 22.](art-022.md)
-- [Art. 23.](art-023.md)
+- [Art. 23. · (L comma 3 e 4 - R comma 1, 2, 5, 6 e 7) Disciplina della denuncia di inizio attivita'](art-023.md)
 - [Titolo III · AGIBILITA' DEGLI EDIFICI Capo I Certificato di agibilita'](altro/chp_VII.md)
 - [art. 24](art-024.md)
 - [art. 25](art-025.md)
