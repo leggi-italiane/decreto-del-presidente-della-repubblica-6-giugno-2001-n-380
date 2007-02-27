@@ -139,7 +139,7 @@
 - [Art. 114. · (L) Responsabilita' del committente o del proprietario (legge 18 maggio 1990, n. 46, art. 10)](art-114.md)
 - [art. 115](art-115.md)
 - [Art. 116. · (L) Ordinaria manutenzione degli impianti e cantieri (legge 18 maggio 1990, n. 46, art. 12)](art-116.md)
-- [Art. 117.](art-117.md)
+- [art. 117](art-117.md)
 - [Art. 118. · (L) Verifiche (legge 18 maggio 1990, n. 46, art. 14)](art-118.md)
 - [Art. 119. · (L) Regolamento di attuazione (legge 18 maggio 1990, n. 46, art. 15)](art-119.md)
 - [Art. 120. · (L) Sanzioni (legge 18 maggio 1990, n. 46, art. 16)](art-120.md)
