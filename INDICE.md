@@ -9,7 +9,7 @@
 - [Art. 4. · (L) Regolamenti edilizi comunali (legge 17 agosto 1942, n. 1150, art. 33)](art-004.md)
 - [art. 5](art-005.md)
 - [Titolo II · TITOLI ABILITATIVI Capo I Disposizioni generali](altro/chp_II.md)
-- [art. 6](art-006.md)
+- [Art. 6.](art-006.md)
 - [art. 7](art-007.md)
 - [Art. 8. · (L) Attivita' edilizia dei privati su aree demaniali (legge 17 agosto 1942, n. 1150, art. 31, comma 3)](art-008.md)
 - [art. 9](art-009.md)
