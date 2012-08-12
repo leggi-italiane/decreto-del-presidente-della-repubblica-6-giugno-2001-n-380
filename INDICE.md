@@ -13,6 +13,7 @@
 - [art. 7](art-007.md)
 - [Art. 8. · (L) Attivita' edilizia dei privati su aree demaniali (legge 17 agosto 1942, n. 1150, art. 31, comma 3)](art-008.md)
 - [art. 9](art-009.md)
+- [Art. 9-bis. · (Documentazione amministrativa).](art-009-bis.md)
 - [Capo II · Permesso di costruire Sezione I Nozione e caratteristiche](altro/chp_III.md)
 - [art. 10](art-010.md)
 - [art. 11](art-011.md)
