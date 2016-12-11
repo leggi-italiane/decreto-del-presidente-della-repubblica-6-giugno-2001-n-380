@@ -4,10 +4,10 @@
 
 2. In caso di presentazione contestuale della segnalazione certificata di inizio attivita' e dell'istanza di acquisizione di tutti gli atti di assenso, comunque denominati, necessari per l'intervento edilizio, l'interessato puo' dare inizio ai lavori solo dopo la comunicazione da parte dello sportello unico dell'avvenuta acquisizione dei medesimi atti di assenso o dell'esito positivo della conferenza di servizi.
 
-3. Le disposizioni di cui ai commi 1 e 2 , si applicano anche alla comunicazione dell'inizio dei lavori di cui all'articolo 6, comma 2, qualora siano necessari atti di assenso, comunque denominati, per la realizzazione dell'intervento edilizio.
+3. Le disposizioni di cui ai commi 1 e 2 , si applicano anche alla comunicazione dell'inizio dei lavori di cui all'articolo 6-bis, qualora siano necessari atti di assenso, comunque denominati, per la realizzazione dell'intervento edilizio.
 
 4. All'interno delle zone omogenee A) di cui al decreto del Ministro dei lavori pubblici 2 aprile 1968, n. 1444, e in quelle equipollenti secondo l'eventuale diversa denominazione adottata dalle leggi regionali, i comuni devono individuare con propria deliberazione, da adottare entro il 30 giugno 2014, le aree nelle quali non e' applicabile la segnalazione certificata di inizio attivita' per interventi di demolizione e ricostruzione, o per varianti a permessi di costruire, comportanti modifiche della sagoma.
 
 Senza nuovi o maggiori oneri a carico della finanza pubblica, decorso tale termine e in mancanza di intervento sostitutivo della regione ai sensi della normativa vigente, la deliberazione di cui al primo periodo e' adottata da un Commissario nominato dal Ministro delle infrastrutture e dei trasporti. Nelle restanti aree interne alle zone omogenee A) e a quelle equipollenti di cui al primo periodo, gli interventi cui e' applicabile la segnalazione certificata di inizio attivita' non possono in ogni caso avere inizio prima che siano decorsi trenta giorni dalla data di presentazione della segnalazione.
 
-Nelle more dell'adozione della deliberazione di cui al primo periodo e comunque in sua assenza, non trova applicazione per le predette zone omogenee A) la segnalazione certificata di inizio attivita' con modifica della sagoma
+Nelle more dell'adozione della deliberazione di cui al primo periodo e comunque in sua assenza, non trova applicazione per le predette zone omogenee A) la segnalazione certificata di inizio attivita' con modifica della sagoma.

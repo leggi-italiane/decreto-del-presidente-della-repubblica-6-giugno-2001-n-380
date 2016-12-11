@@ -1,1 +1,1 @@
-## Capo III · Segnalazione certificata di inizio attivita' e denuncia di inizio attivita'
+## Capo III · Segnalazione certificata di inizio di attivita'
