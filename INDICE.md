@@ -120,6 +120,7 @@
 - [Sezione II · VIGILANZA SULLE COSTRUZIONI IN ZONE SISMICHE](altro/chp_XVIII.md)
 - [art. 93](art-093.md)
 - [Art. 94. · (L) Autorizzazione per l'inizio dei lavori (legge 3 febbraio 1974, n. 64, art. 18)](art-094.md)
+- [Art. 94-bis. · (Disciplina degli interventi strutturali in zone sismiche).](art-094-bis.md)
 - [Sezione III · Repressione delle violazioni](altro/chp_XIX.md)
 - [Art. 95. · (L) Sanzioni penali (legge 3 febbraio 1974, n. 64, art. 20)](art-095.md)
 - [Art. 96. · (L) Accertamento delle violazioni (legge 3 febbraio 1974, n. 64, art. 21)](art-096.md)
