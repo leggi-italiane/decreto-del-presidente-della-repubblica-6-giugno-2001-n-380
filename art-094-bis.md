@@ -1,20 +1,20 @@
-## Art. 94-bis. · (Disciplina degli interventi strutturali in zone sismiche).
+## Art. 94-bis. · (Disciplina degli interventi strutturali in zone sismiche)
 
 1. Ai fini dell'applicazione delle disposizioni di cui ai capi I, II e IV della parte seconda del presente testo unico, sono considerati, nel rispetto di quanto previsto agli articoli 52 e 83:
 
 a) interventi "rilevanti" nei riguardi della pubblica incolumita':
 
-1) gli interventi di adeguamento o miglioramento sismico di costruzioni esistenti nelle localita' sismiche ad alta sismicita' (zona 1) e a media sismicita' (zona 2, limitatamente a valori di peak ground acceleration-PGA compresi fra 0,20 g e 0,25 g);
+1) gli interventi di adeguamento o miglioramento sismico di costruzioni esistenti nelle localita' sismiche ad alta sismicita' (zona 1) e a media sismicita' (zona 2, limitatamente a valori di accelerazione ag compresi fra 0,20 g e 0,25 g);
 
-2) le nuove costruzioni che si discostino dalle usuali tipologie o che per la loro particolare complessita' strutturale richiedano piu' articolate calcolazioni e verifiche;
+2) le nuove costruzioni che si discostino dalle usuali tipologie o che per la loro particolare complessita' strutturale richiedano piu' articolate calcolazioni e verifiche , situate nelle localita' sismiche, ad eccezione di quelle a bassa sismicita' (zone 3 e 4) ;
 
-3) gli interventi relativi ad edifici di interesse strategico e alle opere infrastrutturali la cui funzionalita' durante gli eventi sismici assume rilievo fondamentale per le finalita' di protezione civile, nonche' relativi agli edifici e alle opere infrastrutturali che possono assumere rilevanza in relazione alle conseguenze di un loro eventuale collasso;
+3) gli interventi relativi ad edifici di interesse strategico e alle opere infrastrutturali la cui funzionalita' durante gli eventi sismici assume rilievo fondamentale per le finalita' di protezione civile, nonche' relativi agli edifici e alle opere infrastrutturali che possono assumere rilevanza in relazione alle conseguenze di un loro eventuale collasso , situati nelle localita' sismiche, ad eccezione di quelle a bassa sismicita' (zone 3 e 4) ;
 
 b) interventi di "minore rilevanza" nei riguardi della pubblica incolumita':
 
-1) gli interventi di adeguamento o miglioramento sismico di costruzioni esistenti nelle localita' sismiche a media sismicita' (zona 2, limitatamente a valori di PGA compresi fra 0,15 g e 0,20 g, e zona 3);
+1) gli interventi di adeguamento o miglioramento sismico di costruzioni esistenti nelle localita' sismiche a media sismicita' (zona 2, limitatamente a valori di ag compresi fra 0,15 g e 0,20 g) e zona 3;
 
-2) le riparazioni e gli interventi locali sulle costruzioni esistenti;
+2) le riparazioni e gli interventi locali sulle costruzioni esistenti , compresi gli edifici e le opere infrastrutturali di cui alla lettera a), numero 3) ;
 
 3) le nuove costruzioni che non rientrano nella fattispecie di cui alla lettera a), n. 2);
 
