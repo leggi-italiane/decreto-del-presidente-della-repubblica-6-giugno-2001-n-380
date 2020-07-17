@@ -12,6 +12,6 @@ c) commerciale;
 
 d) rurale.
 
-2. La destinazione d'uso di un fabbricato o di una unita' immobiliare e' quella prevalente in termini di superficie utile.
+2. La destinazione d'uso dell'immobile o dell'unita' immobiliare e' quella stabilita dalla documentazione di cui all'articolo 9-bis, comma 1-bis.
 
 3. Le regioni adeguano la propria legislazione ai principi di cui al presente articolo entro novanta giorni dalla data della sua entrata in vigore. Decorso tale termine, trovano applicazione diretta le disposizioni del presente articolo. Salva diversa previsione da parte delle leggi regionali e degli strumenti urbanistici comunali, il mutamento della destinazione d'uso all'interno della stessa categoria funzionale e' sempre consentito.
