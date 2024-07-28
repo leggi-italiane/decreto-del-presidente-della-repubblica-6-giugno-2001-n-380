@@ -1,0 +1,13 @@
+## Art. 34-ter. · (Casi particolari di interventi eseguiti in parziale difformita' dal titolo).
+
+1. Gli interventi realizzati come varianti in corso d'opera che costituiscono parziale difformita' dal titolo rilasciato prima della data di entrata in vigore della legge 28 gennaio 1977, n. 10, e che non sono riconducibili ai casi di cui all'articolo 34-bis possono essere regolarizzati con le modalita' di cui ai commi 2 e 3, sentite le amministrazioni competenti secondo la normativa di settore.
+
+2. L'epoca di realizzazione delle varianti di cui al comma 1 e' provata mediante la documentazione di cui all'articolo 9-bis, comma 1-bis, quarto e quinto periodo. Nei casi in cui sia impossibile accertare l'epoca di realizzazione della variante mediante la documentazione indicata nel primo periodo, il tecnico incaricato attesta la data di realizzazione con propria dichiarazione e sotto la propria responsabilita'. In caso di dichiarazione falsa o mendace si applicano le sanzioni penali, comprese quelle previste dal capo VI del testo unico delle disposizioni legislative e regolamentari in materia di documentazione amministrativa, di cui al decreto del Presidente della Repubblica 28 dicembre 2000, n. 445.
+
+3. Nei casi di cui al comma 1, il responsabile dell'abuso o il proprietario dell'immobile possono regolarizzare l'intervento mediante presentazione di una segnalazione certificata di inizio attivita' e il pagamento, a titolo di oblazione, di una somma determinata ai sensi dell'articolo 36-bis, comma 5. L'amministrazione competente adotta i provvedimenti di cui all'articolo 19, comma 3, della legge 7 agosto 1990, n. 241, anche nel caso in cui accerti l'interesse pubblico concreto e attuale alla rimozione delle opere.
+
+Si applicano le disposizioni di cui all'articolo 36-bis, commi 4 e 6.
+
+Per gli interventi di cui al comma 1 eseguiti in assenza o difformita' dall'autorizzazione paesaggistica resta fermo quanto previsto dall'articolo 36-bis, comma 5-bis.
+
+4. Le parziali difformita', realizzate durante l'esecuzione dei lavori oggetto di un titolo abilitativo, accertate all'esito di sopralluogo o ispezione dai funzionari incaricati di effettuare verifiche di conformita' edilizia, rispetto alle quali non sia seguito un ordine di demolizione o di riduzione in pristino e sia stata rilasciata la certificazione di abitabilita' o di agibilita' nelle forme previste dalla legge, non annullabile ai sensi dell'articolo 21-nonies della legge 7 agosto 1990, n. 241, sono soggette, in deroga a quanto previsto dall'articolo 34, alla disciplina delle tolleranze costruttive di cui all'articolo 34-bis
